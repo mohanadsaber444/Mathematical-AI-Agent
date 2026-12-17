@@ -1,0 +1,10 @@
+
+langchain>=1.5,<2.0
+langchain-openai
+langchain-community
+langchain-ollama
+sympy
+typing-extensions
+wikipedia
+python-dotenv
+pytest
